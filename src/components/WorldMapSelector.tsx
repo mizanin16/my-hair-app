@@ -5,7 +5,8 @@ import {
     Marker,
     useMapEvents,
 } from "react-leaflet";
-import L, { LeafletMouseEvent } from "leaflet";
+import L from "leaflet";
+import type { LeafletMouseEvent } from "leaflet";
 import "leaflet/dist/leaflet.css";
 
 const markerIcon = new L.Icon({
@@ -32,7 +33,6 @@ interface Props {
     onSelect: (coords: { lat: number; lon: number }) => void;
 }
 
-// Обход строгих типов — для TS, на runtime не влияет
 const AnyMapContainer = MapContainer as any;
 const AnyTileLayer = TileLayer as any;
 const AnyMarker = Marker as any;

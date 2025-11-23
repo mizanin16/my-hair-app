@@ -1,10 +1,11 @@
-import {
+import type {
     AnalysisResult,
     ElementKey,
     ElementStatus,
     RegionElementCounts,
     RegionId,
 } from "../types";
+
 import { ELEMENT_KEYS } from "../types";
 import { ELEMENT_MODEL } from "../config/elements";
 import { ELEMENT_RECOMMENDATIONS } from "../config/recommendations";

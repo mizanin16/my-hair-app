@@ -1,8 +1,9 @@
-import {
+import type {
     CitySuggestion,
     RegionId,
     UserLocation,
 } from "../types";
+
 import { REGIONS } from "../config/regions";
 
 const GEO_DB_BASE = "https://wft-geo-db.p.rapidapi.com/v1/geo";
